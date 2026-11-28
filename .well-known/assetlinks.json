@@ -4,7 +4,10 @@
     "target": {
       "namespace": "android_app",
       "package_name": "rs.iced.android_demo",
-      "sha256_cert_fingerprints": ["87:5D:52:EC:51:B6:B5:05:E6:F2:AD:3F:30:37:C1:4A:4B:EA:F8:64:55:46:72:34:04:47:AF:64:BA:C5:AD:C0"]
+      "sha256_cert_fingerprints": [
+        "87:5D:52:EC:51:B6:B5:05:E6:F2:AD:3F:30:37:C1:4A:4B:EA:F8:64:55:46:72:34:04:47:AF:64:BA:C5:AD:C0",
+        "E4:7B:7F:62:61:B7:97:C2:CA:9E:DA:C2:DE:DF:3D:E2:03:95:24:29:AB:DA:32:81:6A:6F:C2:E7:03:F9:03:1C"
+      ]
     }
   }
 ]
