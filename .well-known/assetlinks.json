@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "rs.iced.android_demo",
+      "sha256_cert_fingerprints": ["87:5D:52:EC:51:B6:B5:05:E6:F2:AD:3F:30:37:C1:4A:4B:EA:F8:64:55:46:72:34:04:47:AF:64:BA:C5:AD:C0"]
+    }
+  }
+]
